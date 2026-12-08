@@ -1,0 +1,417 @@
+{
+  "generatedAt": "2026-12-08T05:30:38.909Z",
+  "embedder": "pinecone:llama-text-embed-v2",
+  "vectorStore": "pinecone",
+  "totals": {
+    "documents": 58,
+    "chunks": 308
+  },
+  "documents": [
+    {
+      "file": "public/about-the-developer.md",
+      "title": "About the Developer - Tusar Imran",
+      "department": "Developer Portfolio",
+      "accessLevel": "public",
+      "chunks": 8
+    },
+    {
+      "file": "public/benefits-overview.md",
+      "title": "Employee Benefits Overview",
+      "department": "People",
+      "accessLevel": "public",
+      "chunks": 5
+    },
+    {
+      "file": "public/code-of-conduct.md",
+      "title": "Code of Conduct",
+      "department": "People",
+      "accessLevel": "public",
+      "chunks": 5
+    },
+    {
+      "file": "public/developer-blog-index.md",
+      "title": "Developer Blog Index",
+      "department": "Developer Portfolio",
+      "accessLevel": "public",
+      "chunks": 4
+    },
+    {
+      "file": "public/developer-projects-overview.md",
+      "title": "Developer Projects Overview",
+      "department": "Developer Portfolio",
+      "accessLevel": "public",
+      "chunks": 5
+    },
+    {
+      "file": "public/leave-policy.md",
+      "title": "Leave Policy",
+      "department": "HR",
+      "accessLevel": "public",
+      "chunks": 5
+    },
+    {
+      "file": "public/portfolio-blog-clean-code-principles-javascript.md",
+      "title": "Blog: Clean Code Principles for JavaScript Developers",
+      "department": "Developer Blog",
+      "accessLevel": "public",
+      "chunks": 7
+    },
+    {
+      "file": "public/portfolio-blog-freelancing-tips-bangla.md",
+      "title": "Blog: ফ্রিল্যান্সিং শুরু করার আগে যা জানা দরকার",
+      "department": "Developer Blog",
+      "accessLevel": "public",
+      "chunks": 7
+    },
+    {
+      "file": "public/portfolio-blog-git-workflow-best-practices.md",
+      "title": "Blog: Git Workflow Best Practices for Professional Teams",
+      "department": "Developer Blog",
+      "accessLevel": "public",
+      "chunks": 6
+    },
+    {
+      "file": "public/portfolio-blog-hello.md",
+      "title": "Blog: Hello — I'm a Full-Stack JavaScript Developer",
+      "department": "Developer Blog",
+      "accessLevel": "public",
+      "chunks": 1
+    },
+    {
+      "file": "public/portfolio-blog-junior-developer-mistakes-bangla.md",
+      "title": "Blog: জুনিয়র ডেভেলপার হিসেবে যে ভুলগুলো করেছিলাম",
+      "department": "Developer Blog",
+      "accessLevel": "public",
+      "chunks": 9
+    },
+    {
+      "file": "public/portfolio-blog-nextjs-performance-optimization.md",
+      "title": "Blog: Next.js Performance Optimization: From Good to Great",
+      "department": "Developer Blog",
+      "accessLevel": "public",
+      "chunks": 6
+    },
+    {
+      "file": "public/portfolio-blog-nextjs-ui-checklist.md",
+      "title": "Blog: Next.js UI checklist before delivery",
+      "department": "Developer Blog",
+      "accessLevel": "public",
+      "chunks": 1
+    },
+    {
+      "file": "public/portfolio-blog-product-minded-development.md",
+      "title": "Blog: Product-minded development: how I ship clean features",
+      "department": "Developer Blog",
+      "accessLevel": "public",
+      "chunks": 1
+    },
+    {
+      "file": "public/portfolio-blog-programming-reality-check-bangla.md",
+      "title": "Blog: প্রোগ্রামিং শেখা শুরু করার আগে যা জানা উচিত",
+      "department": "Developer Blog",
+      "accessLevel": "public",
+      "chunks": 8
+    },
+    {
+      "file": "public/portfolio-blog-rabbitmq-nestjs-bangla.md",
+      "title": "Blog: RabbitMQ কি এবং কেন ব্যবহার করবেন? NestJS দিয়ে বাস্তব উদাহরণ",
+      "department": "Developer Blog",
+      "accessLevel": "public",
+      "chunks": 13
+    },
+    {
+      "file": "public/portfolio-blog-react-architecture-patterns.md",
+      "title": "Blog: React Architecture Patterns: Building Scalable Applications",
+      "department": "Developer Blog",
+      "accessLevel": "public",
+      "chunks": 11
+    },
+    {
+      "file": "public/portfolio-blog-react-design-patterns.md",
+      "title": "Blog: React Design Patterns: The Complete Guide",
+      "department": "Developer Blog",
+      "accessLevel": "public",
+      "chunks": 13
+    },
+    {
+      "file": "public/portfolio-blog-react-interview-questions.md",
+      "title": "Blog: React Interview Questions: The Ultimate Guide for 2026",
+      "department": "Developer Blog",
+      "accessLevel": "public",
+      "chunks": 17
+    },
+    {
+      "file": "public/portfolio-blog-react-state-management-guide.md",
+      "title": "Blog: React State Management: A Complete Guide for 2026",
+      "department": "Developer Blog",
+      "accessLevel": "public",
+      "chunks": 4
+    },
+    {
+      "file": "public/portfolio-blog-redis-nestjs-bangla.md",
+      "title": "Blog: Redis কি এবং কেন ব্যবহার করবেন? NestJS দিয়ে বাস্তব উদাহরণ",
+      "department": "Developer Blog",
+      "accessLevel": "public",
+      "chunks": 20
+    },
+    {
+      "file": "public/portfolio-blog-typescript-tips-for-react.md",
+      "title": "Blog: 10 TypeScript Tips Every React Developer Should Know",
+      "department": "Developer Blog",
+      "accessLevel": "public",
+      "chunks": 6
+    },
+    {
+      "file": "public/portfolio-blog-web-development-start.md",
+      "title": "Blog: ওয়েব ডেভেলপমেন্ট শুরু করবেন কীভাবে?",
+      "department": "Developer Blog",
+      "accessLevel": "public",
+      "chunks": 2
+    },
+    {
+      "file": "public/portfolio-blog-why-nextjs.md",
+      "title": "Blog: নেক্সট জেএস (Next.js) কেন শিখবেন?",
+      "department": "Developer Blog",
+      "accessLevel": "public",
+      "chunks": 2
+    },
+    {
+      "file": "public/portfolio-project-adoc-scanner-composer.md",
+      "title": "ADOC Scanner Composer — Document Scanner for Android",
+      "department": "Developer Portfolio",
+      "accessLevel": "public",
+      "chunks": 4
+    },
+    {
+      "file": "public/portfolio-project-advanced-todo-app.md",
+      "title": "Advanced Todo App",
+      "department": "Developer Portfolio",
+      "accessLevel": "public",
+      "chunks": 4
+    },
+    {
+      "file": "public/portfolio-project-agent-hub.md",
+      "title": "Agent Hub — Control Coding Agents from Your Phone",
+      "department": "Developer Portfolio",
+      "accessLevel": "public",
+      "chunks": 4
+    },
+    {
+      "file": "public/portfolio-project-agy-browser-extension.md",
+      "title": "agy-browser-extension — Browser Control for Coding Agents",
+      "department": "Developer Portfolio",
+      "accessLevel": "public",
+      "chunks": 4
+    },
+    {
+      "file": "public/portfolio-project-alerm.md",
+      "title": "Alerm — Mission-Based Smart Alarm for Android",
+      "department": "Developer Portfolio",
+      "accessLevel": "public",
+      "chunks": 4
+    },
+    {
+      "file": "public/portfolio-project-cet-portal.md",
+      "title": "CET Portal — Entrepreneurship Centre Management Platform",
+      "department": "Developer Portfolio",
+      "accessLevel": "public",
+      "chunks": 4
+    },
+    {
+      "file": "public/portfolio-project-clearmic.md",
+      "title": "ClearMic — Real-Time Noise Cancellation for Windows",
+      "department": "Developer Portfolio",
+      "accessLevel": "public",
+      "chunks": 4
+    },
+    {
+      "file": "public/portfolio-project-cpbs-admission-system.md",
+      "title": "CPBS Admission System — Online Applications with Manual Payment Verification",
+      "department": "Developer Portfolio",
+      "accessLevel": "public",
+      "chunks": 4
+    },
+    {
+      "file": "public/portfolio-project-eldoria.md",
+      "title": "Eldoria — Academy of Arcane Arts (3D Browser Game)",
+      "department": "Developer Portfolio",
+      "accessLevel": "public",
+      "chunks": 4
+    },
+    {
+      "file": "public/portfolio-project-expense-tracker.md",
+      "title": "Expense Tracker",
+      "department": "Developer Portfolio",
+      "accessLevel": "public",
+      "chunks": 4
+    },
+    {
+      "file": "public/portfolio-project-interview-prep-hub.md",
+      "title": "Interview Prep Hub — Technical Interview Questions",
+      "department": "Developer Portfolio",
+      "accessLevel": "public",
+      "chunks": 4
+    },
+    {
+      "file": "public/portfolio-project-kanban-graphql-board.md",
+      "title": "Kanban Board — GraphQL Project Management",
+      "department": "Developer Portfolio",
+      "accessLevel": "public",
+      "chunks": 4
+    },
+    {
+      "file": "public/portfolio-project-library-management-website.md",
+      "title": "Library Management Website",
+      "department": "Developer Portfolio",
+      "accessLevel": "public",
+      "chunks": 4
+    },
+    {
+      "file": "public/portfolio-project-musicamp.md",
+      "title": "MusicAmp — Android Music Player with 10-Band EQ",
+      "department": "Developer Portfolio",
+      "accessLevel": "public",
+      "chunks": 4
+    },
+    {
+      "file": "public/portfolio-project-operation-railhead.md",
+      "title": "Operation Railhead — Tactical Stealth Mission",
+      "department": "Developer Portfolio",
+      "accessLevel": "public",
+      "chunks": 4
+    },
+    {
+      "file": "public/portfolio-project-pagelight.md",
+      "title": "Pagelight — Offline E-Book Reader for Android",
+      "department": "Developer Portfolio",
+      "accessLevel": "public",
+      "chunks": 4
+    },
+    {
+      "file": "public/portfolio-project-pryme.md",
+      "title": "PRYME — Workout Tracker for Android",
+      "department": "Developer Portfolio",
+      "accessLevel": "public",
+      "chunks": 4
+    },
+    {
+      "file": "public/portfolio-project-rust-remote-desktop.md",
+      "title": "Rust Remote Desktop — Low-Latency Remote Control",
+      "department": "Developer Portfolio",
+      "accessLevel": "public",
+      "chunks": 4
+    },
+    {
+      "file": "public/portfolio-project-shopnext-ecommerce.md",
+      "title": "ShopNext — Discover Quality Products",
+      "department": "Developer Portfolio",
+      "accessLevel": "public",
+      "chunks": 4
+    },
+    {
+      "file": "public/portfolio-project-sobji-bazar.md",
+      "title": "Sobji Bazar — Bangladesh Vegetable Price Trends",
+      "department": "Developer Portfolio",
+      "accessLevel": "public",
+      "chunks": 4
+    },
+    {
+      "file": "public/portfolio-project-spendly.md",
+      "title": "Spendly — Private Offline Expense Tracker",
+      "department": "Developer Portfolio",
+      "accessLevel": "public",
+      "chunks": 4
+    },
+    {
+      "file": "public/portfolio-project-starconnect-platform.md",
+      "title": "StarConnect Platform",
+      "department": "Developer Portfolio",
+      "accessLevel": "public",
+      "chunks": 4
+    },
+    {
+      "file": "public/privacy-statement.md",
+      "title": "Privacy Statement",
+      "department": "Legal",
+      "accessLevel": "public",
+      "chunks": 5
+    },
+    {
+      "file": "public/vulnerability-disclosure.md",
+      "title": "Vulnerability Disclosure Policy",
+      "department": "Security",
+      "accessLevel": "public",
+      "chunks": 4
+    },
+    {
+      "file": "internal/expense-and-travel-policy.md",
+      "title": "Expense and Travel Policy",
+      "department": "Finance",
+      "accessLevel": "internal",
+      "chunks": 4
+    },
+    {
+      "file": "internal/incident-response-runbook.md",
+      "title": "Incident Response Runbook",
+      "department": "Engineering",
+      "accessLevel": "internal",
+      "chunks": 5
+    },
+    {
+      "file": "internal/it-acceptable-use.md",
+      "title": "IT Acceptable Use Policy",
+      "department": "IT",
+      "accessLevel": "internal",
+      "chunks": 5
+    },
+    {
+      "file": "internal/onboarding-checklist.md",
+      "title": "New Starter Onboarding Checklist",
+      "department": "People",
+      "accessLevel": "internal",
+      "chunks": 4
+    },
+    {
+      "file": "internal/remote-work-guidelines.md",
+      "title": "Remote Work Guidelines",
+      "department": "Operations",
+      "accessLevel": "internal",
+      "chunks": 5
+    },
+    {
+      "file": "confidential/executive-remuneration.md",
+      "title": "Executive Remuneration Framework",
+      "department": "Board",
+      "accessLevel": "confidential",
+      "chunks": 4
+    },
+    {
+      "file": "confidential/pricing-and-discount-authority.md",
+      "title": "Pricing and Discount Authority",
+      "department": "Sales",
+      "accessLevel": "confidential",
+      "chunks": 4
+    },
+    {
+      "file": "confidential/salary-bands.md",
+      "title": "Salary Bands 2026",
+      "department": "HR",
+      "accessLevel": "confidential",
+      "chunks": 5
+    },
+    {
+      "file": "confidential/security-incident-postmortem.md",
+      "title": "Security Incident Postmortem",
+      "department": "Security",
+      "accessLevel": "confidential",
+      "chunks": 4
+    },
+    {
+      "file": "confidential/termination-and-redundancy.md",
+      "title": "Performance Improvement and Termination Procedure",
+      "department": "HR",
+      "accessLevel": "confidential",
+      "chunks": 5
+    }
+  ]
+}
